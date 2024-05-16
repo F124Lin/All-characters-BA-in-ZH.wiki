@@ -32,3 +32,6 @@ serika_\(swimsuit\)_\(blue_archive\), serika_\(blue_archive\), 1girl, official_a
 ### Okusora Ayane / 奥空 アヤネ (-)【绫音】
 yane_\(blue_archive\),1girl,pointy_ears,glasses,red-framed_eyewear,long_sleeves,collared_shirt,white_shirt,school_uniform,blue_necktie,hair_flower,
 
+## Former
+### Yume / ユメ【梦】
+yume_\(blue_archive\), 1girl, large_breasts, white_shirt, huge_breasts, abydos_high_school_swimsuit, collared_shirt, cleavage, pleated_skirt, black_gloves, long_sleeves
