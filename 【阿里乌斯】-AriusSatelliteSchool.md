@@ -1,4 +1,4 @@
-# AriusSquad【阿里乌斯小队】
+# 【阿里乌斯小队】AriusSquad
 
 ### 【纱织】JōmaeSaori/錠前サオリ
 saori_\(blue_archive\),1girl,large_breasts,navel,baseball_cap,black_shirt,sleeveless_shirt,bare_shoulders,stomach,black_hat,black_gloves,black_pants,midriff,
